@@ -1,9 +1,8 @@
-
 # Litecoin Quantum Exposure Survey
 
 **An independent research project by PQCryptoLab**
 
-**Status: Phase 0 — Research pre-registration draft v1.1.**
+**Status: Phase 0 — Research pre-registration draft v1.2.**  
 **Research execution has not started. No blockchain data has been collected.**
 
 ---
@@ -42,7 +41,7 @@ Results will distinguish measurable quantities from lower-bound estimates and fi
 
 ## 4. Exposure Classification
 
-Single-key and unclassifiable outputs will be assigned to the following categories:
+Single-key hashed outputs will be assigned to the following categories:
 
 | Category | Meaning |
 |---|---|
@@ -52,6 +51,8 @@ Single-key and unclassifiable outputs will be assigned to the following categori
 | E3 | Unclassifiable output |
 
 These categories describe observable blockchain evidence. E0 does not mean that an output is guaranteed to be safe or spendable.
+
+Other output types with publicly visible keys are not classified as E0. P2SH and P2WSH are examined separately under the Script Track. P2TR is handled conditionally and separately if its inclusion criteria are satisfied.
 
 ### Script Track
 
@@ -121,17 +122,22 @@ The study will report UTXO counts, LTC values, unique commitments, and unique pu
 
 **Current phase: Phase 0 — Research design and pre-registration.**
 
-The v1.1 pre-registration is a draft awaiting approval. Gate G0 has not been passed.
+The v1.2 pre-registration is a draft awaiting technical review and explicit approval. Gate G0 has not been passed.
 
 At this stage:
 
-- No research code has been written or modified.
-- No blockchain data has been downloaded.
-- No Litecoin node has been installed or started.
+- No survey-specific research code has been written or modified.
+- No blockchain data has been downloaded for this survey.
+- No Litecoin, Bitcoin, or Dogecoin node has been installed or started for this survey.
 - No exposure measurements have been performed.
 - No conclusions about Litecoin's measured exposure are available.
+- The separate LTC-PQM repository and implementation have not been modified as part of this survey.
 
 Research execution will begin only after the methodology and initial approval criteria have been reviewed and approved.
+
+**Current research protocol:** [Phase 0 — Research Pre-registration v1.2](docs/preregistration/PHASE-0-RESEARCH-PREREGISTRATION-v1.2.md)
+
+The v1.2 document is a draft awaiting technical review and explicit approval. Gate G0 has not been passed.
 
 ## 9. Repository Structure
 
@@ -174,10 +180,10 @@ All contributions and reuse of project materials are subject to the applicable r
 
 **PQCryptoLab — Post-Quantum Cryptography Research**
 
-Repository:
+Repository:  
 https://github.com/PQCryptoLab/litecoin-quantum-exposure-survey
 
-Organization:
+Organization:  
 https://github.com/PQCryptoLab
 
 ---
